@@ -117,7 +117,7 @@ def run_scientific_fuzzy(v, c, s):
     # Consequent
     priority = ctrl.Consequent(np.arange(0, 1.01, 0.01), 'priority')
 
-    # Функції належності (Сабов-style: trimf)
+    # Функції належності
     # [0, 0, 4], [2, 5, 8], [6, 10, 10]
     vitality['low'] = fuzz.trimf(vitality.universe, [0, 0, 4])
     vitality['med'] = fuzz.trimf(vitality.universe, [2, 5, 8])
