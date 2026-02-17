@@ -1,0 +1,13 @@
+[project]
+name = "dss1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "networkx>=3.4.2",
+    "scikit-fuzzy>=0.5.0",
+    "scipy>=1.15.3",
+    "streamlit>=1.54.0",
+]
